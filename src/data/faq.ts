@@ -11,7 +11,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
     {
       id: 'basics', title: 'The basics', items: [
         { id: 'free', q: 'Is the education free?', a: 'Yes. The menstrual health education in CycleBuddy is always free, for everyone, so knowing your own body never depends on what you can pay.' },
-        { id: 'launch', q: 'When does CycleBuddy launch?', a: 'CycleBuddy launches this winter, in December 2026 or January 2027. It isn’t in the app stores yet. Join the waitlist on our homepage and we’ll let you know when it’s ready.' },
+        { id: 'launch', q: 'Can I download CycleBuddy?', a: 'Yes. CycleBuddy 2.0 is available now on Google Play and the App Store, for free. The Learn series and the private AI are coming next: join the list on our homepage to hear when they arrive.' },
         { id: 'phones', q: 'Which phones does it work on?', a: 'iPhone (iOS) and Android, including affordable Android phones.' },
         { id: 'spanish', q: 'Is CycleBuddy available in Spanish?', a: 'Yes. CycleBuddy is available in English and Spanish, and French is coming soon. This website is also available in French.' },
       ],
@@ -45,7 +45,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
     {
       id: 'basics', title: 'Lo básico', items: [
         { id: 'free', q: '¿La educación es gratuita?', a: 'Sí. La educación sobre salud menstrual de CycleBuddy es siempre gratuita, para todas, para que conocer tu cuerpo nunca dependa de cuánto puedas pagar.' },
-        { id: 'launch', q: '¿Cuándo sale CycleBuddy?', a: 'CycleBuddy llega este invierno, en diciembre de 2026 o enero de 2027. Todavía no está en las tiendas de apps. Únete a la lista de espera en nuestra página de inicio y te avisaremos cuando esté lista.' },
+        { id: 'launch', q: '¿Ya puedo descargar CycleBuddy?', a: 'Sí. CycleBuddy 2.0 ya está disponible gratis en Google Play y en la App Store. La serie Aprende y la IA privada vienen después: únete a la lista en nuestra página de inicio y te avisaremos cuando lleguen.' },
         { id: 'phones', q: '¿En qué teléfonos funciona?', a: 'En iPhone (iOS) y Android, incluidos teléfonos Android económicos.' },
         { id: 'spanish', q: '¿CycleBuddy está en español?', a: 'Sí. CycleBuddy está en español e inglés, y pronto en francés. Este sitio web también está en francés.' },
       ],
@@ -79,7 +79,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
     {
       id: 'basics', title: 'L’essentiel', items: [
         { id: 'free', q: 'L’éducation est-elle gratuite?', a: 'Oui. L’éducation sur la santé menstruelle de CycleBuddy est toujours gratuite, pour toutes, pour que connaître ton corps ne dépende jamais de tes moyens.' },
-        { id: 'launch', q: 'Quand CycleBuddy sera-t-elle lancée?', a: 'CycleBuddy arrive cet hiver, en décembre 2026 ou en janvier 2027. Elle n’est pas encore offerte dans les magasins d’applis. Inscris-toi à la liste d’attente sur notre page d’accueil : nous te préviendrons dès qu’elle sera prête.' },
+        { id: 'launch', q: 'Puis-je télécharger CycleBuddy?', a: 'Oui. CycleBuddy 2.0 est offerte gratuitement sur Google Play et l’App Store. La série Apprendre et l’IA privée arrivent ensuite : inscris-toi à la liste sur notre page d’accueil pour savoir quand elles seront prêtes.' },
         { id: 'phones', q: 'Sur quels téléphones fonctionne-t-elle?', a: 'Sur iPhone (iOS) et Android, y compris les téléphones Android abordables.' },
         { id: 'spanish', q: 'CycleBuddy est-elle offerte en espagnol? Et en français?', a: 'CycleBuddy est offerte en anglais et en espagnol, et le français arrive bientôt. Ce site Web, lui, est déjà offert en français.' },
       ],

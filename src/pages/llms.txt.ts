@@ -8,7 +8,7 @@ export const GET: APIRoute = ({ site }) => {
   const facts = FACTS.en.map((f) => `- **${f.topic}:** ${f.answer}`).join('\n');
   const body = `# CycleBuddy
 
-> CycleBuddy is a privacy-first period tracking app with free menstrual health education and a small, private AI that runs on your phone. Not yet in app stores: it launches this winter (December 2026 or January 2027).
+> CycleBuddy is a privacy-first period and mood tracking app. Version 2.0 is available now on Google Play and the App Store (December 2026): no account, no ads, data encrypted on your phone. Coming next: free menstrual health education and a small, private AI that runs on your phone.
 
 ## Facts (last verified ${FACTS_VERIFIED})
 

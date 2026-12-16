@@ -1,0 +1,104 @@
+---
+// "Available now": what CycleBuddy 2.0 does today, with real screens and the store buttons,
+// then what comes next (the rest of this page describes where we're going).
+import { Image } from 'astro:assets';
+import Icon from '../Icon.astro';
+import { t, type Lang } from '../../i18n/utils';
+import enHome from '../../assets/app/en-home.png';
+import enCal from '../../assets/app/en-track-mid.png';
+import enMood from '../../assets/app/en-track-mood2.png';
+import enAlign from '../../assets/app/en-align.png';
+import esHome from '../../assets/app/es-home.png';
+import esCal from '../../assets/app/es-track-mid.png';
+import esMood from '../../assets/app/es-track-mood2.png';
+import esAlign from '../../assets/app/es-align.png';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang).today;
+// The app speaks English and Spanish; French visitors see the English screens.
+const shots = lang === 'es' ? [esCal, esHome, esMood, esAlign] : [enCal, enHome, enMood, enAlign];
+const PLAY = 'https://play.google.com/store/apps/details?id=ca.cyclebuddy.app';
+const APPLE = 'https://apps.apple.com/app/id6752791783';
+---
+<section class="today" id="today">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow reveal">{s.eyebrow}</p>
+      <h2 class="reveal" style="--i:1">{s.h}</h2>
+      <p class="lead reveal" style="--i:2">{s.p}</p>
+    </div>
+
+    <div class="fan reveal-scale" aria-hidden="true">
+      {shots.map((img, i) => (
+        <div class="ph" style={`--r:${(i - 1.5) * 7}deg;--y:${Math.abs(i - 1.5) * 26}px;z-index:${i === 1 || i === 2 ? 2 : 1}`}><Image src={img} alt="" widths={[260, 520]} sizes="(max-width: 760px) 42vw, 230px" /></div>
+      ))}
+    </div>
+
+    <ul class="now" role="list">
+      {s.items.map((it, i) => (
+        <li class="reveal" style={`--i:${i}`}><span class="ck" aria-hidden="true"><Icon name="check" size={15} /></span>{it}</li>
+      ))}
+    </ul>
+
+    <div class="stores reveal">
+      <a class="store" href={PLAY} target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.4c-.3.3-.4.7-.4 1.2v16.8c0 .5.1.9.4 1.2l9.3-9.6zM14.6 13l2.7 2.8-11 6.3c-.4.2-.8.3-1.1.2zm0-2L5.2 1.7c.3-.1.7 0 1.1.2l11 6.3zm4-1.6 2.8 1.6c.9.5.9 1.8 0 2.3l-2.8 1.6-3-3z"/></svg>
+        <span><small>Android</small>Google Play</span>
+      </a>
+      <a class="store" href={APPLE} target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2.1-3.7 2.2-3.8-1.2-1.7-3-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.2zM13.9 5.2c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
+        <span><small>iPhone</small>App Store</span>
+      </a>
+    </div>
+
+    <div class="next reveal">
+      <p class="next-h">{s.nextH}</p>
+      <ul role="list">
+        {s.next.map((n) => <li>{n}</li>)}
+      </ul>
+      <p class="next-p">{s.nextP}</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .today { background: linear-gradient(180deg, var(--white), var(--ivory-2)); overflow: hidden; }
+  .today .lead { margin-top: 16px; }
+
+  /* Four real screens, fanned like cards in a hand */
+  .fan { display: flex; justify-content: center; align-items: flex-end; margin: 56px auto 8px; height: clamp(300px, 40vw, 470px); }
+  .ph {
+    width: clamp(130px, 19vw, 230px); flex: none; margin: 0 clamp(-34px, -2.6vw, -14px);
+    border-radius: clamp(22px, 3vw, 34px); padding: clamp(5px, .7vw, 8px); background: #1f1a1c;
+    box-shadow: 0 30px 60px -20px rgba(92, 0, 23, .45);
+    transform: rotate(var(--r)) translateY(var(--y));
+    transition: transform .6s var(--ease);
+    position: relative;
+  }
+  .ph :global(img) { display: block; width: 100%; height: auto; border-radius: clamp(17px, 2.4vw, 27px); }
+  .fan:hover .ph { transform: rotate(calc(var(--r) * 1.3)) translateY(calc(var(--y) * 1.3 - 10px)); }
+
+  .now { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; max-width: 860px; margin: 44px auto 0; }
+  .now li { display: inline-flex; align-items: center; gap: 9px; background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px 9px 10px; font-size: 15px; color: var(--ink, #2B2B2B); }
+  .ck { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--grad); flex: none; }
+
+  .stores { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+  .store { display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px 12px 18px; border-radius: 999px; background: var(--burgundy); color: #fff; text-decoration: none; box-shadow: 0 12px 28px -12px rgba(128, 0, 32, .8); transition: transform .25s var(--ease), background .25s; }
+  .store:hover { transform: translateY(-2px); background: #6b001b; }
+  .store svg { width: 22px; height: 22px; flex: none; }
+  .store span { display: flex; flex-direction: column; font-weight: 600; font-size: 17px; line-height: 1.1; }
+  .store small { font-size: 11px; font-weight: 500; opacity: .8; letter-spacing: .04em; text-transform: uppercase; }
+
+  .next { max-width: 760px; margin: 64px auto 0; text-align: center; padding: 28px clamp(20px, 4vw, 40px); border-radius: 24px; border: 1px dashed #E7C2CF; background: rgba(255, 255, 255, .6); }
+  .next-h { font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--burgundy); }
+  .next ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0; }
+  .next li { font-size: 14px; font-weight: 600; color: var(--teal-ink); background: var(--teal-soft); border-radius: 999px; padding: 6px 14px; }
+  .next-p { color: var(--muted); font-size: 15.5px; }
+
+  @media (max-width: 760px) {
+    .fan { height: auto; flex-wrap: wrap; gap: 14px; }
+    .ph { margin: 0; transform: none; width: 42vw; }
+    .fan:hover .ph { transform: none; }
+    .ph:nth-child(n+3) { display: none; }
+  }
+</style>

@@ -5,7 +5,7 @@ import { t, type Lang } from '../../i18n/utils';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t(lang).hero;
-const icons = ['phone', 'book', 'code', 'globe'] as const;
+const icons = ['lock', 'phone', 'heart', 'globe'] as const;
 ---
 <section class="hero" id="top">
   <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -18,7 +18,7 @@ const icons = ['phone', 'book', 'code', 'globe'] as const;
       </h1>
       <p class="lead rise" style="--d:3">{s.lead}</p>
       <div class="ctas rise" style="--d:4">
-        <a href="#waitlist" class="btn btn-primary">{s.ctaWait}<Icon name="arrow" size={18} class="arrow" /></a>
+        <a href="#today" class="btn btn-primary">{s.ctaWait}<Icon name="arrow" size={18} class="arrow" /></a>
         <a href="#privacy" class="btn btn-ghost">{s.ctaHow}</a>
       </div>
       <ul class="trust rise" style="--d:5" role="list">
