@@ -77,7 +77,7 @@ const fr: Dict = {
     epNext: 'Quiz après l’épisode 5',
     epNote: 'Trois amies, un appartement, et les faits sans détour.',
   },
-  marquee: ['Suivre', 'Apprendre', 'S’aligner', 'IA sur ton téléphone', 'Éducation gratuite', 'Code source ouvert', 'Confidentialité dès la conception'],
+  marquee: ['Suivre', 'Apprendre', 'S’aligner', 'IA sur ton téléphone', 'Éducation gratuite', 'Code source ouvert, bientôt', 'Confidentialité dès la conception'],
   how: {
     eyebrow: 'Comment ça marche',
     h: 'Suivre. Apprendre. S’aligner.',
@@ -127,7 +127,7 @@ const fr: Dict = {
     localItems: [
       'Elle ne voit que ce que tu notes dans CycleBuddy. Elle ne peut pas ouvrir tes messages, tes photos, tes contacts ni tes autres applis.',
       'Elle ne peut pas passer d’appels, envoyer de messages ni modifier quoi que ce soit sur ton téléphone. Elle suggère; c’est toi qui décides.',
-      'Son code est ouvert : tout le monde peut vérifier exactement ce qu’elle fait.',
+      'Son code sera ouvert : tout le monde pourra vérifier exactement ce qu’elle fait.',
     ],
     localMore: 'D’autres questions sur l’IA',
   },
@@ -139,7 +139,7 @@ const fr: Dict = {
       { k: 'Par défaut', h: 'Elles restent sur ton téléphone', p: 'Tes notes sont chiffrées et stockées sur ton appareil. Pas besoin de compte pour suivre ton cycle.' },
       { k: 'À toi de choisir', h: 'Sauvegarde chiffrée', p: 'Active une sauvegarde dans le nuage que toi seule peux déverrouiller. Nous ne pouvons pas la lire.' },
       { k: 'Bientôt', h: 'Aider la science', p: 'Partage des données anonymisées avec des laboratoires de recherche en santé des femmes, une étude à la fois. Tu vois qui fait la demande, et tu peux arrêter quand tu veux.' },
-      { k: 'Toujours', h: 'Code source ouvert', p: 'Tout le monde peut examiner le code et vérifier que l’appli fait bien ce qu’elle annonce.' },
+      { k: 'Bientôt', h: 'Code source ouvert', p: 'Nous publierons le code pour que tout le monde puisse vérifier que l’appli fait bien ce qu’elle annonce.' },
     ],
     honestB: 'La confidentialité s’accompagne d’une responsabilité.',
     honest:

@@ -46,7 +46,7 @@ const es: Dict = {
     hi: 'Buenos días',
     day: 'Día 14 · Ovulación',
     track: 'Registra tu ciclo',
-    trackS: 'Tu periodo, ánimo, síntomas y notas',
+    trackS: 'Tu periodo, emociones, síntomas y notas',
     free: 'GRATIS',
     pro: 'PRO',
     learn: 'Aprende',
@@ -68,7 +68,7 @@ const es: Dict = {
     logTitle: 'Hoy',
     logSub: '¿Cómo te sientes?',
     logCycle: 'Día 14 de 28',
-    logChips: ['Cólicos 6/10', 'Poca energía', 'Antojo de salado', 'Tranquila'],
+    logChips: ['Cólicos 6/10', 'Poca energía', 'Antojo de salado', 'Con calma'],
     logSaved: 'Guardado en este teléfono',
     epLevel: 'Nivel 1 · Episodio 4',
     epTitle: '¿Por qué nos dan cólicos?',
@@ -76,12 +76,12 @@ const es: Dict = {
     epNext: 'Quiz después del episodio 5',
     epNote: 'Tres amigas, un departamento y los hechos, sin rodeos.',
   },
-  marquee: ['Registra', 'Aprende', 'Alinea', 'IA en tu teléfono', 'Educación gratuita', 'Código abierto', 'Privacidad desde el diseño'],
+  marquee: ['Registra', 'Aprende', 'Alinea', 'IA en tu teléfono', 'Educación gratuita', 'Código abierto, muy pronto', 'Privacidad desde el diseño'],
   how: {
     eyebrow: 'Cómo funciona',
     h: 'Registra. Aprende. Alinea.',
     items: [
-      { h: 'Registra', p: 'Anota tu periodo, dolor, energía, ánimo y notas en segundos. Un calendario simple y bonito.' },
+      { h: 'Registra', p: 'Anota tu periodo, dolor, energía, emociones y notas en segundos. Un calendario simple y bonito.' },
       { h: 'Aprende', p: 'Educación gratuita sobre salud menstrual, contada en una serie corta de comedia y no en artículos larguísimos.' },
       { h: 'Alinea', p: 'Organiza tus días según tus hormonas: qué comer, cómo moverte y cuándo descansar, a la medida de tu cuerpo.' },
     ],
@@ -126,7 +126,7 @@ const es: Dict = {
     localItems: [
       'Solo ve lo que registras en CycleBuddy. No puede abrir tus mensajes, fotos, contactos ni otras apps.',
       'No puede hacer llamadas, enviar mensajes ni cambiar nada en tu teléfono. Ella sugiere; tú decides.',
-      'Su código es abierto, así que cualquiera puede comprobar exactamente qué hace.',
+      'Su código será abierto, así que cualquiera podrá comprobar exactamente qué hace.',
     ],
     localMore: 'Más preguntas sobre la IA',
   },
@@ -138,7 +138,7 @@ const es: Dict = {
       { k: 'Por defecto', h: 'Se quedan en tu teléfono', p: 'Tus registros se cifran y se guardan en tu teléfono. No necesitas crear una cuenta para registrar tu ciclo.' },
       { k: 'Tú eliges', h: 'Respaldo cifrado', p: 'Activa un respaldo en la nube que solo tú puedes abrir. Nosotros no podemos leerlo.' },
       { k: 'Muy pronto', h: 'Ayuda a la ciencia', p: 'Comparte datos anonimizados con laboratorios que investigan la salud de la mujer, un estudio a la vez. Ves quién lo pide y puedes dejar de participar cuando quieras.' },
-      { k: 'Siempre', h: 'Código abierto', p: 'Cualquiera puede revisar el código y comprobar que la app hace lo que dice.' },
+      { k: 'Muy pronto', h: 'Código abierto', p: 'Publicaremos el código para que cualquiera pueda comprobar que la app hace lo que dice.' },
     ],
     honestB: 'La privacidad también implica responsabilidad.',
     honest:
@@ -147,7 +147,7 @@ const es: Dict = {
   research: {
     eyebrow: 'Investigación',
     h: 'Tus datos, tu decisión.',
-    p: 'Cuando les preguntamos a las mujeres por sus datos de salud, algunas estaban felices de compartirlos con laboratorios que impulsan la salud de la mujer. Otras no querían compartirlos nunca. Las dos tienen razón. Ser dueña de tus datos es que la decisión sea tuya.',
+    p: 'Cuando les preguntamos a las mujeres por sus datos de salud, algunas estaban felices de compartirlos con laboratorios que impulsan la salud de la mujer. Otras no querían compartirlos nunca. Las dos tienen razón. Que tus datos sean tuyos significa que la decisión también es tuya.',
     cards: [
       { n: '17+', h: 'Primero, escuchar', p: 'Al menos 17 mujeres de 18 a 40 años respondieron nuestro cuestionario sobre la menstruación, las apps y la privacidad. Sus respuestas dieron forma a cada función, incluida esta: tú eliges.' },
       { n: '0', h: 'Nada se comparte por defecto', p: 'Tus registros están cifrados y se quedan en tu celular. Compartir sigue desactivado a menos que tú lo actives. ¿No quieres compartir nunca? Entonces nunca se comparte.' },
@@ -156,7 +156,7 @@ const es: Dict = {
     partnerB: '¿Investigas sobre salud de la mujer?',
     partnerS: 'Estamos preparando nuestros primeros estudios y buscamos universidades y empresas aliadas.',
     partnerCta: 'Colaboremos',
-    more: 'Qué significa ser dueña de tus datos',
+    more: 'Qué significa que tus datos sean tuyos',
   },
   blog: {
     eyebrow: 'Blog',
@@ -223,7 +223,7 @@ const es: Dict = {
   pages: {
     research: {
       title: 'Investigación · CycleBuddy',
-      description: 'Ser dueña de tus datos es decidir qué pasa con ellos. Cómo CycleBuddy protege tu decisión, y cómo universidades y empresas pueden colaborar en nuestros primeros estudios.',
+      description: 'Que tus datos sean tuyos significa decidir qué pasa con ellos. Cómo CycleBuddy protege tu decisión, y cómo universidades y empresas pueden colaborar en nuestros primeros estudios.',
       partnerH: 'Colaboremos',
       partnerP: 'Universidades, laboratorios y empresas que trabajan en salud de la mujer: cuéntennos su pregunta de investigación y les responderemos.',
     },

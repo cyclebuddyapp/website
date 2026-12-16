@@ -22,7 +22,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
         { id: 'sell', q: 'Does CycleBuddy sell my data?', a: 'No. We don’t sell your data. You decide what happens to it, and the most private option is always the default.' },
         { id: 'lose', q: 'What happens if I lose my phone?', a: 'If your data lives only on your phone and you lose it without a backup, your data is gone too. To protect yourself, turn on the encrypted backup that only you can unlock.' },
         { id: 'research', q: 'How does sharing data with research work?', a: 'Only if you choose to. Each study asks you separately, and you see the lab, the question and what’s shared before you say yes. Data is anonymized before it leaves your phone, and you can stop anytime. Data already shared with a lab can’t be recalled.' },
-        { id: 'open', q: 'Is CycleBuddy open source?', a: 'Yes. Anyone can check the code to see that the app does what it says.' },
+        { id: 'open', q: 'Is CycleBuddy open source?', a: 'Not yet, but it will be: we will publish the code so anyone can check that the app does what it says.' },
       ],
     },
     {
@@ -44,7 +44,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
   es: [
     {
       id: 'basics', title: 'Lo básico', items: [
-        { id: 'free', q: '¿La educación es gratuita?', a: 'Sí. La educación sobre salud menstrual de CycleBuddy es siempre gratuita, para todas, para que conocer tu cuerpo nunca dependa de cuánto puedas pagar.' },
+        { id: 'free', q: '¿La educación es gratuita?', a: 'Sí. La educación sobre salud menstrual de CycleBuddy es siempre gratuita, para todo el mundo, para que conocer tu cuerpo nunca dependa de cuánto puedas pagar.' },
         { id: 'launch', q: '¿Ya puedo descargar CycleBuddy?', a: 'Sí. CycleBuddy 2.0 ya está disponible gratis en Google Play y en la App Store. La serie Aprende y la IA privada vienen después: únete a la lista en nuestra página de inicio y te avisaremos cuando lleguen.' },
         { id: 'phones', q: '¿En qué teléfonos funciona?', a: 'En iPhone (iOS) y Android, incluidos teléfonos Android económicos.' },
         { id: 'spanish', q: '¿CycleBuddy está en español?', a: 'Sí. CycleBuddy está en español e inglés, y pronto en francés. Este sitio web también está en francés.' },
@@ -56,7 +56,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
         { id: 'sell', q: '¿CycleBuddy vende mis datos?', a: 'No. No vendemos tus datos. Tú decides qué pasa con ellos, y la opción más privada siempre viene activada por defecto.' },
         { id: 'lose', q: '¿Qué pasa si pierdo mi teléfono?', a: 'Si tus datos solo viven en tu teléfono y lo pierdes sin tener un respaldo, también pierdes tus datos. Para protegerte, activa el respaldo cifrado que solo tú puedes abrir.' },
         { id: 'research', q: '¿Cómo funciona compartir datos con la investigación?', a: 'Solo si tú lo eliges. Cada estudio te pide permiso por separado, y antes de aceptar ves el laboratorio, la pregunta y qué se comparte. Los datos se anonimizan antes de salir de tu teléfono y puedes dejar de participar cuando quieras. Los datos ya compartidos con un laboratorio no se pueden recuperar.' },
-        { id: 'open', q: '¿CycleBuddy es de código abierto?', a: 'Sí. Cualquiera puede revisar el código y comprobar que la app hace lo que dice.' },
+        { id: 'open', q: '¿CycleBuddy es de código abierto?', a: 'Todavía no, pero lo será: publicaremos el código para que cualquiera pueda comprobar que la app hace lo que dice.' },
       ],
     },
     {
@@ -90,7 +90,7 @@ export const FAQ: Record<Lang, FaqGroup[]> = {
         { id: 'sell', q: 'CycleBuddy vend-elle mes données?', a: 'Non. Nous ne vendons pas tes données. C’est toi qui décides de ce qu’elles deviennent, et l’option la plus confidentielle est toujours celle par défaut.' },
         { id: 'lose', q: 'Que se passe-t-il si je perds mon téléphone?', a: 'Si tes données ne vivent que sur ton téléphone et que tu le perds sans sauvegarde, tes données sont perdues elles aussi. Pour te protéger, active la sauvegarde chiffrée que toi seule peux déverrouiller.' },
         { id: 'research', q: 'Comment fonctionne le partage de données avec la recherche?', a: 'Uniquement si tu le choisis. Chaque étude te demande ton accord séparément, et avant de dire oui, tu vois le laboratoire, la question et les données partagées. Les données sont anonymisées avant de quitter ton téléphone, et tu peux arrêter quand tu veux. Les données déjà partagées avec un laboratoire ne peuvent pas être récupérées.' },
-        { id: 'open', q: 'CycleBuddy est-elle à code source ouvert?', a: 'Oui. Tout le monde peut examiner le code et vérifier que l’appli fait bien ce qu’elle annonce.' },
+        { id: 'open', q: 'CycleBuddy est-elle à code source ouvert?', a: 'Pas encore, mais elle le sera : nous publierons le code pour que tout le monde puisse vérifier que l’appli fait bien ce qu’elle annonce.' },
       ],
     },
     {

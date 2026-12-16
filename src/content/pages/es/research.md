@@ -1,7 +1,7 @@
 ---
 eyebrow: Investigación
 h1: Tus datos, tu decisión.
-lead: "Cuando les preguntamos a las mujeres por sus datos de salud, las respuestas fueron distintas. Algunas estaban felices de compartirlos con laboratorios que impulsan la salud de la mujer. Otras no querían compartirlos nunca, con nadie. Las dos tienen razón. Eso es, de verdad, ser dueña de tus datos: la decisión es tuya."
+lead: "Cuando les preguntamos a las mujeres por sus datos de salud, las respuestas fueron distintas. Algunas estaban felices de compartirlos con laboratorios que impulsan la salud de la mujer. Otras no querían compartirlos nunca, con nadie. Las dos tienen razón. Eso es, de verdad, que tus datos sean tuyos: la decisión es tuya."
 updated: 2026-11-23
 ---
 

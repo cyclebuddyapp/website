@@ -73,7 +73,7 @@ const en = {
     epNext: 'Quiz after episode 5',
     epNote: 'Three friends, one apartment, the facts said plainly.',
   },
-  marquee: ['Track', 'Learn', 'Align', 'On-device AI', 'Free education', 'Open source', 'Private by design'],
+  marquee: ['Track', 'Learn', 'Align', 'On-device AI', 'Free education', 'Open source, coming soon', 'Private by design'],
   how: {
     eyebrow: 'How it works',
     h: 'Track. Learn. Align.',
@@ -123,7 +123,7 @@ const en = {
     localItems: [
       'It only sees what you log in CycleBuddy. It can’t open your messages, photos, contacts or other apps.',
       'It can’t make calls, send messages or change anything on your phone. It suggests; you decide.',
-      'Its code is open source, so anyone can check exactly what it does.',
+      'Its code will be open source, so anyone can check exactly what it does.',
     ],
     localMore: 'More questions about the AI',
   },
@@ -135,7 +135,7 @@ const en = {
       { k: 'Default', h: 'Stays on your phone', p: 'Your logs are encrypted and stored locally. No account is needed to track.' },
       { k: 'Your choice', h: 'Encrypted backup', p: "Turn on a cloud backup that only you can unlock. We can't read it." },
       { k: 'Coming soon', h: 'Help science', p: "Share anonymized data with women's health research labs, one study at a time. You see who's asking, and you can stop anytime." },
-      { k: 'Always', h: 'Open source', p: 'Anyone can check the code to see that the app does what it says.' },
+      { k: 'Coming soon', h: 'Open source', p: 'We will publish the code, so anyone can check that the app does what it says.' },
     ],
     honestB: 'Privacy comes with responsibility.',
     honest:
