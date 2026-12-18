@@ -39,6 +39,7 @@ const fr: Dict = {
     h: 'CycleBuddy 2.0 est là.',
     p: 'La première étape est dans les magasins d’applis : une appli douce et confidentielle pour suivre tes règles et tes émotions. C’est la base de tout ce que tu vois sur cette page.',
     items: ['Suivi des règles et des émotions', 'Chaque phase expliquée', 'Align : organise-toi selon ta phase', 'Chiffrée sur ton téléphone', 'Copie dans le nuage facultative, rien qu’à toi', 'Sans compte ni publicité', 'En anglais et en espagnol'],
+    storesNote: 'Déjà sur l’App Store · Bientôt sur Google Play',
     nextH: 'À venir',
     next: ['Apprendre : la série humoristique', 'L’IA privée', 'Aider la science, si tu le choisis', 'Le français'],
     nextP: 'Le reste de cette page, c’est là où nous allons. Nous le construirons de la même façon : la confidentialité dès la conception.',
