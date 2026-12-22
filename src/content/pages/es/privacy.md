@@ -1,8 +1,8 @@
 ---
 eyebrow: Privacidad
 h1: Política de privacidad del sitio web
-lead: "Esta política cubre solo el sitio web cyclebuddyapp.com. La app CycleBuddy tendrá su propia política de privacidad cuando se lance."
-updated: 2026-11-26
+lead: "Esta política cubre solo el sitio web cyclebuddyapp.com. La app CycleBuddy tiene su propia política de privacidad, en cyclebuddy.ca/es/privacy."
+updated: 2026-12-22
 ---
 
 ## En resumen

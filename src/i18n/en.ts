@@ -35,7 +35,7 @@ const en = {
     h: 'CycleBuddy 2.0 is here.',
     p: 'The first step is in the app stores: a calm, private period and mood tracker. It is the foundation for everything on this page.',
     items: ['Period and mood tracking', 'Every phase explained', 'Align: plan with your phase', 'Encrypted on your phone', 'Optional cloud copy only you can open', 'No account, no ads', 'English and Spanish'],
-    storesNote: 'Now on the App Store · Coming soon to Google Play',
+    storesNote: 'Now on the App Store and Google Play · On Android, look for “CycleBuddyApp: Period Tracker”',
     nextH: 'Coming next',
     next: ['Learn: the comedy series', 'The private AI', 'Help science, if you choose', 'French'],
     nextP: 'The rest of this page is where we are going. We will build it the same way: private by design.',

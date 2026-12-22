@@ -1,8 +1,8 @@
 ---
 eyebrow: Confidentialité
 h1: Politique de confidentialité du site Web
-lead: "Cette politique couvre uniquement le site Web cyclebuddyapp.com. L’appli CycleBuddy aura sa propre politique de confidentialité à son lancement."
-updated: 2026-11-26
+lead: "Cette politique couvre uniquement le site Web cyclebuddyapp.com. L’appli CycleBuddy a sa propre politique de confidentialité, sur cyclebuddy.ca/fr/privacy."
+updated: 2026-12-22
 ---
 
 ## En bref

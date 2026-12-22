@@ -38,7 +38,7 @@ const es: Dict = {
     h: 'Ya llegó CycleBuddy 2.0.',
     p: 'El primer paso ya está en las tiendas de apps: una app tranquila y privada para seguir tu periodo y tus emociones. Es la base de todo lo que ves en esta página.',
     items: ['Registro del periodo y de tus emociones', 'Cada fase explicada', 'Alinear: organízate según tu fase', 'Cifrada en tu teléfono', 'Copia en la nube opcional que solo tú puedes abrir', 'Sin cuenta ni anuncios', 'En español e inglés'],
-    storesNote: 'Ya en la App Store · Muy pronto en Google Play',
+    storesNote: 'Ya en la App Store y Google Play · En Android, busca “CycleBuddyApp: Ciclo Menstrual”',
     nextH: 'Lo que viene',
     next: ['Aprende: la serie de comedia', 'La IA privada', 'Ayuda a la ciencia, si tú quieres', 'Francés'],
     nextP: 'El resto de esta página es hacia dónde vamos. Lo construiremos igual: con la privacidad desde el diseño.',
